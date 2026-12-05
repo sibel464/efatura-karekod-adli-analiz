@@ -1,0 +1,13 @@
+# Ham faturalar ve kişisel veri içeren dosyalar ASLA depoya girmez (KVKK)
+*.pdf
+*.zip
+calisma/
+gelen/
+raw/
+dataset/
+ledger.csv
+custody.jsonl
+features_*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

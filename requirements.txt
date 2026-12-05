@@ -1,0 +1,9 @@
+pikepdf
+pymupdf
+pyzbar
+segno
+opencv-python-headless
+pandas
+numpy
+scipy
+Pillow
