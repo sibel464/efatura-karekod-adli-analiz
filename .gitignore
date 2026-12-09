@@ -11,3 +11,7 @@ features_*.csv
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Saldırı (sahte belge) üretim kodu sorumlu açıklama gereği yayımlanmaz
+efqr/attacks.py
+efqr/dataset.py
