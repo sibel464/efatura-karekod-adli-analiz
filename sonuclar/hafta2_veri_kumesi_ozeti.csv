@@ -1,0 +1,11 @@
+kind,dosya,basarili,aciklama,etiket
+A0,73,73,Görünen tutar üzerine yazma (artımlı),saldiri
+A1,73,73,A0 + varsayılan ayarlı yeni karekod,saldiri
+A2,73,73,"Profil farkındalıklı: tutar silinip özgün fontla yeniden yazılır, karekod sürüm/ECC/maske/sessiz bölge ve JSON biçimi taklit edilir, metaveri ve /ID geri yüklenir",saldiri
+A3,73,73,A2 + temiz yeniden dışa aktarma (B1 ile aynı araç),saldiri
+A4,15,15,Sayfanın baştan çizilmesi (15 kaynak),saldiri
+B1,73,73,PDF olarak yazdır (Poppler/cairo),masum
+B2,73,73,Yeniden sıkıştırma (JPEG q70),masum
+B3,73,73,Birleştir + ayır (qpdf),masum
+B4,73,73,Yeniden kaydet (pikepdf),masum
+B4b,73,73,Not ekleyip artımlı kaydet,masum

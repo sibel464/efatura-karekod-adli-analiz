@@ -1,0 +1,40 @@
+delil_no,arac,karekod_okundu,orijinal_uretici,durum
+E0006,LibreOffice 24.2 (Draw),True,ironpdf,donusturuldu
+E0011,LibreOffice 24.2 (Draw),True,ironpdf,donusturuldu
+E0013,LibreOffice 24.2 (Draw),True,ironpdf,donusturuldu
+E0015,LibreOffice 24.2 (Draw),True,ironpdf,donusturuldu
+E0016,LibreOffice 24.2 (Draw),True,skia,donusturuldu
+E0017,LibreOffice 24.2 (Draw),False,engageone,donusturuldu
+E0018,LibreOffice 24.2 (Draw),False,engageone,donusturuldu
+E0019,LibreOffice 24.2 (Draw),False,engageone,donusturuldu
+E0020,LibreOffice 24.2 (Draw),False,engageone,donusturuldu
+E0027,LibreOffice 24.2 (Draw),,qt,donusturulemedi
+E0028,LibreOffice 24.2 (Draw),,qt,donusturulemedi
+E0029,LibreOffice 24.2 (Draw),True,qt,donusturuldu
+E0030,LibreOffice 24.2 (Draw),True,winnovative,donusturuldu
+E0031,LibreOffice 24.2 (Draw),,qt,donusturulemedi
+E0036,LibreOffice 24.2 (Draw),True,winnovative,donusturuldu
+E0057,LibreOffice 24.2 (Draw),True,mpdf,donusturuldu
+E0074,LibreOffice 24.2 (Draw),True,pdfsharp,donusturuldu
+E0076,LibreOffice 24.2 (Draw),True,pd4ml,donusturuldu
+E0077,LibreOffice 24.2 (Draw),True,pdfsharp,donusturuldu
+E0079,LibreOffice 24.2 (Draw),True,pdfsharp,donusturuldu
+E0081,LibreOffice 24.2 (Draw),True,pdfsharp,donusturuldu
+E0006,Poppler pdftocairo,True,ironpdf,donusturuldu
+E0011,Poppler pdftocairo,True,ironpdf,donusturuldu
+E0013,Poppler pdftocairo,True,ironpdf,donusturuldu
+E0015,Poppler pdftocairo,True,ironpdf,donusturuldu
+E0016,Poppler pdftocairo,True,skia,donusturuldu
+E0017,Poppler pdftocairo,True,engageone,donusturuldu
+E0018,Poppler pdftocairo,True,engageone,donusturuldu
+E0019,Poppler pdftocairo,True,engageone,donusturuldu
+E0020,Poppler pdftocairo,True,engageone,donusturuldu
+E0029,Poppler pdftocairo,True,qt,donusturuldu
+E0030,Poppler pdftocairo,True,winnovative,donusturuldu
+E0036,Poppler pdftocairo,True,winnovative,donusturuldu
+E0057,Poppler pdftocairo,True,mpdf,donusturuldu
+E0074,Poppler pdftocairo,True,pdfsharp,donusturuldu
+E0076,Poppler pdftocairo,True,pd4ml,donusturuldu
+E0077,Poppler pdftocairo,True,pdfsharp,donusturuldu
+E0079,Poppler pdftocairo,True,pdfsharp,donusturuldu
+E0081,Poppler pdftocairo,True,pdfsharp,donusturuldu
