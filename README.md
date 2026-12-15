@@ -53,6 +53,7 @@ karekodları PDF faturalarda pasif olarak ne ölçüde doğrulanabilir?
 - Karşılaştırma tabanları (yalnız metaveri/yapı, [3] tarzı profil) %1 ve %5 yanlış alarmda hiçbir saldırıyı yakalayamadı.
 - B1–A3: rakam fontu 42/0 (McNemar p < 0,001); rastgele orman AUC 0,995, permütasyon p = 0,005.
 - Parmak izi hipotezi kısmen kabul: ECC, JSON imzası, gömme ve üretici aynı düzenleyicide %100 sabit; 59 düzenleyicide 31 profil.
+- Tarayıcı alt kümesi ([tablo](sonuclar/hafta3/gercek_arac_tarayici.csv)): Chrome 9/9 karekodu korudu; 8'inde güçlü/destekleyici alarm yok, rakam fontu hiç yanlış alarm vermedi. Microsoft Print to PDF metin katmanını siliyor.
 - A4 bu hafta 15 kaynaktan 73 kaynağa genişletildi. Ayrıntılar: [`sonuclar/hafta3/`](sonuclar/hafta3/)
 
 ## Kurulum

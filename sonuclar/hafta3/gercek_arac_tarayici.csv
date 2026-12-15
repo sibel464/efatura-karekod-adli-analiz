@@ -1,0 +1,11 @@
+no,arac,karekod_okundu,metin_katmani,yanlis_alarm_guclu_destekleyici,rakam_fontu
+C01,Chrome (PDFium),True,True,yok,False
+C02,Chrome (PDFium),True,True,karekod-metin (fatura no metinde yok),False
+C03,Chrome (PDFium),True,True,yok,False
+C04,Chrome (PDFium),True,True,yok,False
+C05,Chrome (PDFium),True,True,yok,False
+C06,Chrome (PDFium),True,True,yok,False
+C07,Chrome (PDFium),True,True,yok,False
+C08,Chrome (PDFium),True,True,yok,False
+C09,Chrome (PDFium),True,True,yok,False
+C10,Microsoft Print to PDF,True,False,karekod-metin (metin katmanı yok),False
