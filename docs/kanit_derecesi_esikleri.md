@@ -18,3 +18,12 @@ Kurallar:
 4. Deneyden sonra eklenen her gösterge ayrı satırda "sonradan eklendi" notuyla raporlanır.
 
 Uygulama: `efqr/indicators.py` (`STRONG_MAX = 0.01`, `SUPPORT_MAX = 0.05`, `grade()`).
+
+## Sonradan eklenen göstergeler
+
+| Gösterge | Eklenme | Neden | Masum yanlış alarm |
+|---|---|---|---|
+| `I_digit_font` — yalnızca rakam/tutar basan font | 3. hafta, deney sonuçları incelendikten sonra | A2/A3 saldırılarının tutarı yeniden yazarken yeni bir font eklediği görüldü | 6/438 (üst sınır %3,0 → destekleyici) |
+
+Bu gösterge aynı veri üzerinde seçildiği için sonuçlar "önceden tanımlı" ve "+ sonradan eklenen" olarak
+iki ayrı satırda raporlanır; bağımsız faturalarla yeniden sınanması gerekir.

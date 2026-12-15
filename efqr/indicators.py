@@ -27,6 +27,8 @@ INDICATORS = [
      lambda r: r["producer_family"] in EDIT_TOOLS),
     ("I_dup_font", "yapi", "Aynı fontun birden fazla kopyası (sonradan font eklenmiş)",
      lambda r: r["dup_font_bases"] > 0),
+    ("I_digit_font", "icerik", "Yalnızca rakam/tutar basan font (tutar sonradan yeniden yazılmış)",
+     lambda r: (r.get("digit_only_fonts") or 0) > 0),
     ("I_overlap", "icerik", "Aynı konumda üst üste binen farklı metin", lambda r: r["overlap_text"] > 0),
     ("I_covered", "icerik", "Beyaz kutuyla örtülmüş metin", lambda r: r["covered_text"] > 0),
     ("I_no_qr", "karekod", "Karekod okunamıyor / JSON geçersiz",
