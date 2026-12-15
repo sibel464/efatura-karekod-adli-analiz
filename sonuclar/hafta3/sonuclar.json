@@ -1,0 +1,153 @@
+{
+ "b1_a3": {
+  "n_cift": 73,
+  "mcnemar": {
+   "I_incremental": {
+    "A3_var_B1_yok": 0,
+    "B1_var_A3_yok": 0,
+    "p": 1.0
+   },
+   "I_moddate": {
+    "A3_var_B1_yok": 0,
+    "B1_var_A3_yok": 0,
+    "p": 1.0
+   },
+   "I_timeline": {
+    "A3_var_B1_yok": 0,
+    "B1_var_A3_yok": 0,
+    "p": 1.0
+   },
+   "I_xmp": {
+    "A3_var_B1_yok": 0,
+    "B1_var_A3_yok": 0,
+    "p": 1.0
+   },
+   "I_edit_tool": {
+    "A3_var_B1_yok": 0,
+    "B1_var_A3_yok": 0,
+    "p": 1.0
+   },
+   "I_dup_font": {
+    "A3_var_B1_yok": 0,
+    "B1_var_A3_yok": 0,
+    "p": 1.0
+   },
+   "I_digit_font": {
+    "A3_var_B1_yok": 42,
+    "B1_var_A3_yok": 0,
+    "p": 0.0
+   },
+   "I_overlap": {
+    "A3_var_B1_yok": 0,
+    "B1_var_A3_yok": 0,
+    "p": 1.0
+   },
+   "I_covered": {
+    "A3_var_B1_yok": 0,
+    "B1_var_A3_yok": 0,
+    "p": 1.0
+   },
+   "I_no_qr": {
+    "A3_var_B1_yok": 0,
+    "B1_var_A3_yok": 0,
+    "p": 1.0
+   },
+   "I_qr_text": {
+    "A3_var_B1_yok": 3,
+    "B1_var_A3_yok": 0,
+    "p": 0.25
+   },
+   "I_multi_qr": {
+    "A3_var_B1_yok": 2,
+    "B1_var_A3_yok": 0,
+    "p": 0.5
+   },
+   "I_arith_gap": {
+    "A3_var_B1_yok": 3,
+    "B1_var_A3_yok": 0,
+    "p": 0.25
+   },
+   "I_arith": {
+    "A3_var_B1_yok": 0,
+    "B1_var_A3_yok": 0,
+    "p": 1.0
+   },
+   "P_doc": {
+    "A3_var_B1_yok": 0,
+    "B1_var_A3_yok": 0,
+    "p": 1.0
+   },
+   "P_qr": {
+    "A3_var_B1_yok": 8,
+    "B1_var_A3_yok": 0,
+    "p": 0.0078
+   }
+  },
+  "lojistik": {
+   "auc": 0.986,
+   "auc_ci95": [
+    0.971,
+    0.997
+   ],
+   "p_permutasyon": 0.005
+  },
+  "rastgele_orman": {
+   "auc": 0.995,
+   "auc_ci95": [
+    0.985,
+    1.0
+   ],
+   "p_permutasyon": 0.005
+  },
+  "onemli_oznitelikler": [
+   [
+    "digit_only_fonts",
+    0.178
+   ],
+   [
+    "tail_amounts",
+    0.144
+   ],
+   [
+    "n_subset_fonts",
+    0.114
+   ],
+   [
+    "n_fonts",
+    0.094
+   ],
+   [
+    "file_size",
+    0.092
+   ],
+   [
+    "n_objects",
+    0.083
+   ],
+   [
+    "module_px",
+    0.053
+   ],
+   [
+    "text_chars",
+    0.045
+   ]
+  ]
+ },
+ "parmak_izi": {
+  "duzenleyici_sayisi": 59,
+  "cok_belgeli_duzenleyici": 6,
+  "duzenleyici_ici_sabitlik": {
+   "qr_ecc": 1.0,
+   "json_sig": 1.0,
+   "embed": 1.0,
+   "img_filter": 0.83,
+   "img_w": 0.83,
+   "producer": 1.0
+  },
+  "farkli_profil_sayisi": 31,
+  "tek_duzenleyiciye_ozgu_profil_orani": 0.71,
+  "profil_basina_ort_duzenleyici": 1.9
+ },
+ "profil_kapsami_orijinal": 0.27
+}

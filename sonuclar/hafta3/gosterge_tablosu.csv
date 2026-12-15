@@ -1,0 +1,17 @@
+gosterge,grup,aciklama,benign_fp,benign_n,benign_fpr,derece,fpr_ust95,O,O_n,B1,B1_n,B2,B2_n,B3,B3_n,B4,B4_n,B4b,B4b_n,A0,A0_n,A1,A1_n,A2,A2_n,A3,A3_n,A4,A4_n
+I_incremental,yapi,Artımlı güncelleme (dosya sonradan eklemeyle değiştirilmiş),73,438,0.16666666666666666,şüphe göstergesi,0.20493586021484067,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,1.0,73,1.0,73,1.0,73,0.0,73,0.0,73,0.0,73
+I_moddate,metaveri,Değiştirme tarihi oluşturma tarihinden farklı,32,438,0.0730593607305936,şüphe göstergesi,0.10157494394613428,0.11,73,0.0,73,0.11,73,0.0,73,0.11,73,0.11,73,0.11,73,0.11,73,0.11,73,0.0,73,0.11,73
+I_timeline,zaman,"PDF, karekoddaki fatura tarihinden önce oluşturulmuş",0,438,0.0,güçlü kanıt,0.00838673268917933,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73
+I_xmp,metaveri,XMP ve Info üretici bilgisi çelişiyor,0,438,0.0,güçlü kanıt,0.00838673268917933,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73
+I_edit_tool,metaveri,Üretici alanında düzenleme/dönüştürme aracı,73,438,0.16666666666666666,şüphe göstergesi,0.20493586021484067,0.0,73,1.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,1.0,73,0.0,73
+I_dup_font,yapi,Aynı fontun birden fazla kopyası (sonradan font eklenmiş),64,438,0.1461187214611872,şüphe göstergesi,0.18272534237655902,0.0,73,0.877,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.877,73,0.0,73
+I_digit_font,icerik,Yalnızca rakam/tutar basan font (tutar sonradan yeniden yazılmış),6,438,0.0136986301369863,destekleyici bulgu,0.02957641254197931,0.014,73,0.014,73,0.014,73,0.014,73,0.014,73,0.014,73,1.0,73,1.0,73,0.699,73,0.589,73,0.0,73
+I_overlap,icerik,Aynı konumda üst üste binen farklı metin,8,438,0.0182648401826484,destekleyici bulgu,0.03567062612369616,0.0,73,0.11,73,0.0,73,0.0,73,0.0,73,0.0,73,1.0,73,1.0,73,0.096,73,0.11,73,0.548,73
+I_covered,icerik,Beyaz kutuyla örtülmüş metin,0,438,0.0,güçlü kanıt,0.00838673268917933,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,1.0,73,1.0,73,0.0,73,0.0,73,0.0,73
+I_no_qr,karekod,Karekod okunamıyor / JSON geçersiz,0,438,0.0,güçlü kanıt,0.00838673268917933,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73
+I_qr_text,karekod,Karekod içeriği görünen metinle uyuşmuyor,4,438,0.0091324200913242,destekleyici bulgu,0.023216469291292844,0.0,73,0.055,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.041,73,0.096,73,0.014,73
+I_multi_qr,karekod,Dosyada birden fazla farklı karekod içeriği (örtülmüş eski karekod),0,438,0.0,güçlü kanıt,0.00838673268917933,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.89,73,0.027,73,0.027,73,0.0,73
+I_arith_gap,karekod,"Vergiler dahil tutar, matrah + KDV toplamından büyük",54,438,0.1232876712328767,şüphe göstergesi,0.15778584955383226,0.123,73,0.123,73,0.123,73,0.123,73,0.123,73,0.123,73,0.123,73,1.0,73,0.164,73,0.164,73,0.164,73
+I_arith,karekod,Karekod JSON aritmetiği tutarsız,0,438,0.0,güçlü kanıt,0.00838673268917933,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73,0.0,73
+P_doc,profil,Belge profili düzenleyicinin referans profiline uymuyor ([3] tarzı),79,120,0.6583333333333333,şüphe göstergesi,0.7424456523481342,0.1,20,1.0,20,1.0,20,1.0,20,0.6,20,0.25,20,1.0,20,1.0,20,1.0,20,1.0,20,1.0,20
+P_qr,profil,Karekod kodlama/gömme profili düzenleyicinin referansına uymuyor,20,120,0.16666666666666666,şüphe göstergesi,0.2456000380773185,0.1,20,0.1,20,0.5,20,0.1,20,0.1,20,0.1,20,0.1,20,1.0,20,0.5,20,0.5,20,1.0,20

@@ -11,7 +11,7 @@ karekodları PDF faturalarda pasif olarak ne ölçüde doğrulanabilir?
 |---|---|---|
 | 1 | H1 Fizibilite · H2 delil zinciri, veri toplama, B1–B4 | ✅ |
 | 2 | H2 A0–A4, gerçek araç alt kümesi · H3/H4 göstergeler ve eşik tanımı | ✅ |
-| 3 | H3 Gösterge deneyi, B1–A3 testi | ⏳ |
+| 3 | H3 Gösterge deneyi, B1–A3 testi, parmak izi | ✅ |
 | 4 | H4 Kanıt derecelendirmeli rapor ve prototip | ⏳ |
 
 ## Modüller
@@ -25,6 +25,8 @@ karekodları PDF faturalarda pasif olarak ne ölçüde doğrulanabilir?
 | `efqr/extract_batch.py` | Paralel öznitelik çıkarımı |
 | `efqr/indicators.py` | Göstergeler, düzenleyici profili, deneyden önce tanımlı kanıt derecesi eşikleri |
 | `docs/kanit_derecesi_esikleri.md` | Eşik tanım belgesi |
+| `efqr/experiment.py` | Gösterge deneyi, gruplu bootstrap, B1–A3 testi, parmak izi |
+| `notebooks/hafta3_deney.ipynb` | 3. hafta akışı |
 | `notebooks/hafta2_veri_kumesi_gostergeler.ipynb` | 2. hafta akışı |
 | `notebooks/hafta1_fizibilite.ipynb` | 1. hafta akışı (Colab) |
 
@@ -40,6 +42,18 @@ karekodları PDF faturalarda pasif olarak ne ölçüde doğrulanabilir?
 - Saldırı kümesi: A0, A1, A2, A3 (73'er) ve A4 (15) → 307 dosya; masum küme B1–B4b → 365 dosya ([özet](sonuclar/hafta2_veri_kumesi_ozeti.csv)).
 - Gerçek araç alt kümesi ([tablo](sonuclar/hafta2_gercek_arac_alt_kumesi.csv)): Poppler 18/18 karekod okundu; LibreOffice 21 denemenin 18'ini dönüştürdü (3 Qt/wkhtmltopdf belgesi açılamadı), 14'ünde karekod okundu — fontla çizilmiş Türk Telekom karekodları (4) LibreOffice'te kayboluyor.
 - Saldırı üretim modülü sorumlu açıklama gereği bu depoda yayımlanmaz; istenirse öğretim üyesine sunulur.
+
+## 3. hafta sonuçları
+
+| Karar kuralı | Masum yanlış alarm | A0 | A1 | A2 | A3 | A4 |
+|---|---|---|---|---|---|---|
+| Önceden tanımlı göstergeler | 12/438 (%2,7) | 1,00 | 1,00 | 0,14 | 0,21 | 0,55 |
+| + rakam fontu (sonradan eklendi) | 18/438 (%4,1) | 1,00 | 1,00 | 0,70 | 0,75 | 0,55 |
+
+- Karşılaştırma tabanları (yalnız metaveri/yapı, [3] tarzı profil) %1 ve %5 yanlış alarmda hiçbir saldırıyı yakalayamadı.
+- B1–A3: rakam fontu 42/0 (McNemar p < 0,001); rastgele orman AUC 0,995, permütasyon p = 0,005.
+- Parmak izi hipotezi kısmen kabul: ECC, JSON imzası, gömme ve üretici aynı düzenleyicide %100 sabit; 59 düzenleyicide 31 profil.
+- A4 bu hafta 15 kaynaktan 73 kaynağa genişletildi. Ayrıntılar: [`sonuclar/hafta3/`](sonuclar/hafta3/)
 
 ## Kurulum
 
