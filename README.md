@@ -12,7 +12,7 @@ karekodları PDF faturalarda pasif olarak ne ölçüde doğrulanabilir?
 | 1 | H1 Fizibilite · H2 delil zinciri, veri toplama, B1–B4 | ✅ |
 | 2 | H2 A0–A4, gerçek araç alt kümesi · H3/H4 göstergeler ve eşik tanımı | ✅ |
 | 3 | H3 Gösterge deneyi, B1–A3 testi, parmak izi | ✅ |
-| 4 | H4 Kanıt derecelendirmeli rapor ve prototip | ⏳ |
+| 4 | H4 Kanıt derecelendirmeli HTML rapor aracı · bağımsız test · OCR karşılaştırması | ✅ |
 
 ## Modüller
 
@@ -25,6 +25,8 @@ karekodları PDF faturalarda pasif olarak ne ölçüde doğrulanabilir?
 | `efqr/extract_batch.py` | Paralel öznitelik çıkarımı |
 | `efqr/indicators.py` | Göstergeler, düzenleyici profili, deneyden önce tanımlı kanıt derecesi eşikleri |
 | `docs/kanit_derecesi_esikleri.md` | Eşik tanım belgesi |
+| `efqr/ocr.py` | Görünen metnin OCR ile okunması (Tesseract, Türkçe); karekod tutarı ve metin katmanıyla karşılaştırma |
+| `efqr/cli.py` | Komut satırı aracı: PDF'ten SHA-256, bulgular ve kanıt derecesiyle HTML adli rapor |
 | `efqr/experiment.py` | Gösterge deneyi, gruplu bootstrap, B1–A3 testi, parmak izi |
 | `notebooks/hafta3_deney.ipynb` | 3. hafta akışı |
 | `notebooks/hafta2_veri_kumesi_gostergeler.ipynb` | 2. hafta akışı |
@@ -56,10 +58,28 @@ karekodları PDF faturalarda pasif olarak ne ölçüde doğrulanabilir?
 - Tarayıcı alt kümesi ([tablo](sonuclar/hafta3/gercek_arac_tarayici.csv)): Chrome 9/9 karekodu korudu; 8'inde güçlü/destekleyici alarm yok, rakam fontu hiç yanlış alarm vermedi. Microsoft Print to PDF metin katmanını siliyor.
 - A4 bu hafta 15 kaynaktan 73 kaynağa genişletildi. Ayrıntılar: [`sonuclar/hafta3/`](sonuclar/hafta3/)
 
+## 4. hafta sonuçları
+
+- **Bağımsız test** (deneyden sonra toplanan 35 yeni fatura, eşikler dondurulmuş): F1 0,872; rakam fontu 192 masum dosyada 0 yanlış alarm ([ayrıntı](sonuclar/hafta4/)).
+- **OCR karşılaştırması** (öneri formundaki görünen metin–metin katmanı kıyası; [tablo](sonuclar/hafta4/ocr_gostergeleri.csv)):
+  - *Karekod tutarı sayfada görünmüyor*: 438 masum dosyada 0 yanlış alarm → güçlü kanıt; A0'ı %100 yakalıyor, karekodu da güncelleyen saldırganlarda (A1–A4) etkisiz. Metin katmanı olmayan Microsoft Print to PDF çıktılarında karekod–metin kontrolünü yeniden mümkün kılıyor.
+  - *Metin katmanında olup sayfada görünmeyen tutar*: A0/A1'de %100, ancak masum dosyalarda %13,7 yanlış alarm (OCR okuma hataları) → yalnızca şüphe göstergesi.
+  - OCR göstergeleri ana karar kuralına eklenmedi (F1 değişmez); HTML araçta `--ocr` ile isteğe bağlıdır.
+
+## Kullanım
+
+```bash
+python -m efqr.cli fatura.pdf -o rapor.html          # pasif analiz, HTML adli rapor
+python -m efqr.cli fatura.pdf -o rapor.html --ocr    # + görünen metnin OCR karşılaştırması
+```
+
+Rapor; dosyanın SHA-256 özetini, her göstergenin sonucunu, kanıt derecesini ve masum işlemlerdeki yanlış alarm
+üst sınırını verir; VKN/TCKN ve ETTN maskelenir. Kesin doğrulama için GİB e-Arşiv sorgusu gerekir.
+
 ## Kurulum
 
 ```bash
-sudo apt-get install -y qpdf poppler-utils libzbar0
+sudo apt-get install -y qpdf poppler-utils libzbar0 tesseract-ocr tesseract-ocr-tur
 pip install -r requirements.txt
 ```
 
