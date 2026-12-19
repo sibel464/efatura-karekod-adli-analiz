@@ -6,7 +6,11 @@ BCH koduna göre okunur.
 """
 import hashlib, json, re
 import cv2, numpy as np, pymupdf
-from pyzbar import pyzbar
+try:  # zbar sistem kütüphanesi yoksa (ör. Colab'da apt başarısız) zxing-cpp kullanılır
+    from pyzbar import pyzbar
+except ImportError:
+    pyzbar = None
+    import zxingcpp
 
 ECC_NAMES = {0b01: "L", 0b00: "M", 0b11: "Q", 0b10: "H"}
 
@@ -31,9 +35,15 @@ def render_gray(page, dpi):
 
 def _decode_img(img):
     out, seen = [], set()
-    for d in pyzbar.decode(img, symbols=[pyzbar.ZBarSymbol.QRCODE]):
-        pts = np.array([(p.x, p.y) for p in d.polygon], np.float32)
-        out.append((d.data, pts)); seen.add(d.data)
+    if pyzbar is not None:
+        for d in pyzbar.decode(img, symbols=[pyzbar.ZBarSymbol.QRCODE]):
+            pts = np.array([(p.x, p.y) for p in d.polygon], np.float32)
+            out.append((d.data, pts)); seen.add(d.data)
+    else:
+        for k in zxingcpp.read_barcodes(img, formats=zxingcpp.BarcodeFormat.QRCode):
+            p = k.position
+            pts = np.float32([(c.x, c.y) for c in (p.top_left, p.top_right, p.bottom_right, p.bottom_left)])
+            out.append((k.text.encode("utf-8"), pts)); seen.add(k.text.encode("utf-8"))
     try:
         ok, texts, pts, _ = cv2.QRCodeDetector().detectAndDecodeMulti(img)
     except cv2.error:

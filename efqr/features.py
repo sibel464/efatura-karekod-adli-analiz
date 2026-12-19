@@ -261,6 +261,11 @@ def extract_all(path):
         data = q.get("data") or {}
         f["issuer"] = str(data.get("vkntckn", "")).strip()
         f.update(consistency(data, txt))
+        if not txt.strip():  # metin katmanı yok (ör. Microsoft Print to PDF sayfayı resme çevirir):
+            for k in [k for k in f if k.startswith("txt_")]:  # karekod–metin karşılaştırması uygulanamaz
+                f[k] = None
+            f["qr_text_mismatches"], f["qr_text_checked"] = None, 0
+        f["text_layer"] = bool(txt.strip())
         f.update(timeline(s, f.get("qr_date")))
         f["_qr_data"] = data
     else:

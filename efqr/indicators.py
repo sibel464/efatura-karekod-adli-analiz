@@ -34,7 +34,7 @@ INDICATORS = [
     ("I_no_qr", "karekod", "Karekod okunamıyor / JSON geçersiz",
      lambda r: (not r.get("qr_found")) or (not r.get("json_ok"))),
     ("I_qr_text", "karekod", "Karekod içeriği görünen metinle uyuşmuyor",
-     lambda r: (r.get("qr_text_mismatches") or 0) > 0 if r.get("qr_found") else None),
+     lambda r: (r.get("qr_text_mismatches") or 0) > 0 if r.get("qr_found") and r.get("qr_text_checked") else None),
     ("I_multi_qr", "karekod", "Dosyada birden fazla farklı karekod içeriği (örtülmüş eski karekod)",
      lambda r: (r.get("n_gib_payloads") or 0) > 1 if r.get("qr_found") else None),
     ("I_arith_gap", "karekod", "Vergiler dahil tutar, matrah + KDV toplamından büyük",
