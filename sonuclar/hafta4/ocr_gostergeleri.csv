@@ -1,0 +1,5 @@
+küme,gösterge,açıklama,masum yanlış alarm,üst sınır,derece,A0,A1,A2,A3,A4
+ana,I_ocr_qr,Karekod tutar/no/tarih sayfada görünmüyor (OCR),0/438,0.008,güçlü kanıt,1.0,0.0,0.08,0.08,0.04
+ana,I_ocr_hidden,Metin katmanında olup sayfada görünmeyen tutar (gizli metin),60/438,0.173,şüphe göstergesi,1.0,1.0,0.22,0.26,0.29
+bagimsiz,I_ocr_qr,Karekod tutar/no/tarih sayfada görünmüyor (OCR),0/192,0.019,destekleyici bulgu,1.0,0.03,0.06,0.06,0.09
+bagimsiz,I_ocr_hidden,Metin katmanında olup sayfada görünmeyen tutar (gizli metin),12/192,0.107,şüphe göstergesi,1.0,1.0,0.09,0.09,0.44
